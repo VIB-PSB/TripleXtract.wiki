@@ -20,7 +20,7 @@ Each field in the sections above is described in the comments of the template co
 
 # Example of a config file
 
-Note: fields with values starting and ending with `%%` must be specified by the user.
+_Note_: fields with values starting and ending with `%%` must be specified by the user.
 
 ```cfg
 [database]
